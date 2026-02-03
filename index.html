@@ -1,0 +1,334 @@
+<!doctype html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <!-- utf-8 works for most cases -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Forcing initial-scale shouldn't be necessary -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Use the latest (edge) version of IE rendering engine -->
+    <title>"Os Sete Sentidos e Outros Lugares", de José Carlos de Vasconcelos</title>
+    <!-- The title tag shows in email notifications, like Android 4.4. -->
+    <!-- Please use an inliner tool to convert all CSS to inline as inpage or external CSS is removed by email clients -->
+    <!-- important in CSS is used to prevent the styles of currently inline CSS from overriding the ones mentioned in media queries when corresponding screen sizes are encountered -->
+
+    <!-- CSS Reset -->
+    <style type="text/css">
+/* What it does: Remove spaces around the email design added by some email clients. */
+      /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+html,  body {
+	margin: 0 !important;
+	padding: 0 !important;
+	height: 100% !important;
+	width: 100% !important;
+}
+/* What it does: Stops email clients resizing small text. */
+* {
+	-ms-text-size-adjust: 100%;
+	-webkit-text-size-adjust: 100%;
+}
+/* What is does: Centers email on Android 4.4 */
+div[style*="margin: 16px 0"] {
+	margin: 0 !important;
+}
+/* What it does: Stops Outlook from adding extra spacing to tables. */
+table,  td {
+	mso-table-lspace: 0pt !important;
+	mso-table-rspace: 0pt !important;
+}
+/* What it does: Fixes webkit padding issue. Fix for Yahoo mail table alignment bug. Applies table-layout to the first 2 tables then removes for anything nested deeper. */
+table {
+	border-spacing: 0 !important;
+	border-collapse: collapse !important;
+	table-layout: fixed !important;
+	margin: 0 auto !important;
+}
+table table table {
+	table-layout: auto;
+}
+/* What it does: Uses a better rendering method when resizing images in IE. */
+img {
+	-ms-interpolation-mode: bicubic;
+}
+/* What it does: Overrides styles added when Yahoo's auto-senses a link. */
+.yshortcuts a {
+	border-bottom: none !important;
+}
+/* What it does: Another work-around for iOS meddling in triggered links. */
+a[x-apple-data-detectors] {
+	color: inherit !important;
+}
+</style>
+
+    <!-- Progressive Enhancements -->
+    <style type="text/css">
+        h1{
+			color:#000000;
+			font-family:sans-serif;
+			font-size:2em;
+			font-style:italic;
+			font-weight:bold;
+			line-height:100%;
+			letter-spacing:normal;
+			text-align:center;
+		}
+		h2{
+			color:#000000;
+			font-family:sans-serif;
+			font-size:1.4em;
+			font-style:normal;
+			font-weight:normal;
+			line-height:100%;
+			letter-spacing:normal;
+			text-align:center;
+		}
+		h3{
+			color:#000000;
+			font-family:sans-serif;
+			font-size:1.4em;
+			font-style:normal;
+			font-weight:bold;
+			line-height:120%;
+			letter-spacing:normal;
+			text-align:center;
+		}
+		h4{
+			color:#000000;
+			font-family:sans-serif;
+			font-size:1.1em;
+			font-style:normal;
+			font-weight:bold;
+			line-height:120%;
+			letter-spacing:normal;
+			text-align:center;
+		}
+		h5{
+			color:#000000;
+			font-family:sans-serif;
+			font-size:14px;
+			font-style:normal;
+			font-weight:normal;
+			letter-spacing:normal;
+			text-align:center;
+		}
+		p{
+			color:#000000;
+			font-family:sans-serif;
+			font-size:1em;
+			font-style:normal;
+			font-weight:normal;
+			line-height:165%;
+			letter-spacing:normal;
+			text-align:left;
+		}
+        /* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+        .button-td:hover,
+        .button-a:hover {
+            background: #555555 !important;
+            border-color: #555555 !important;
+        }
+
+        /* Media Queries */
+        @media screen and (max-width: 700px) {
+
+            .email-container {
+                width: 100% !important;
+            }
+
+            /* What it does: Forces elements to resize to the full width of their container. Useful for resizing images beyond their max-width. */
+            .fluid,
+            .fluid-centered {
+                max-width: 700 !important;
+                height: auto !important;
+                margin-left: auto!important;
+                margin-right: auto!important;
+            }
+            /* And center justify these ones. */
+            .fluid-centered {
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 700 !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+        
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+                
+        }
+
+    </style>
+    </head>
+    <body bgcolor="#FFFFFF" width="100%" style="margin: 0; padding:0" yahoo="yahoo">
+    <table bgcolor="FFFFFF" cellpadding="0" cellspacing="0" border="0" height="100%" width="100%" style="border-collapse:collapse;">
+      <tr>
+        <td>
+            
+            <!-- Visually Hidden Preheader Text : BEGIN -->
+            <div style="display:none;font-size:1px;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;font-family: sans-serif;">"Os Sete Sentidos e Outros Lugares", de José Carlos de Vasconcelos</div>
+            <!-- Visually Hidden Preheader Text : END --> 
+            
+            <!-- Cabeçalho : COMEÇO, alterar imagem -->
+            <table align="center" width="100%" class="email-container">
+            <tr>
+                <td align="center" style="font-size: 0.6em; font-weight: normal; line-height: 1em; color: #000000; font-family: sans-serif; padding:10px 0px 0px 0px">Se não conseguir visualizar corretamente este e-mail <a href="https://nldq.github.io/nl-os-sete-sentidos-e-outros-lugares/">clique aqui</a></td>
+			</tr>
+			<tr>
+				<td style="padding: 0.4em 0em 0em 0em; text-align: center" class="full-width-image"><img src="https://onedrive.live.com/embed?resid=A5ECE9195A592475%21123445&authkey=%21AMxe9px-h8g3JY0&width=700&height=50" alt="Dom Quixote" border="0" align="center" width="700" style="width: 100%; max-width: 700px; height: auto;"></td>
+            </tr>
+			<tr>
+				<td style="padding: 0em 0em 0em 0em; text-align: center" class="full-width-image"><img src="https://1drv.ms/i/c/a5ece9195a592475/IQSO2Yb20oOSQ7dzh8T4BnuOAYS7WGURN69pt_uG21n1pAQ?width=700&height=400" alt="&quot;Os Sete Sentidos e Outros Lugares&quot;, de José Carlos de Vasconcelos." border="0" width="700" align="center" style="width: 100%; max-width: 700px; height: auto;"></td>
+			</tr>
+          </table>
+            <!-- Cabeçalho : FIM --> 
+            
+            <!-- Email Body : BEGIN -->
+            <table cellspacing="0" cellpadding="0" border="0" align="center" bgcolor="#ffffff" width="700" class="email-container">
+            
+<!-- Livro : COMEÇO-->
+            
+				<tr>
+				<td dir="ltr" align="center" valign="top" width="100%" style="padding: 0px;"><table align="center" border="0" cellpadding="0" cellspacing="0" width="90.5%">
+					<table align="center" width="100%">
+						<tbody>
+							<tr>
+							<td valign="top" align="center" style="padding:0px 60px 30px 60px;">
+								<h1 style="color:#42b649">Os Sete Sentidos e Outros Lugares</h1>
+							<h2>José Carlos de Vasconcelos</h2>
+							<h4>Nas livrarias a 17 de Fevereiro</h4>
+								<br>
+								<h4 style="font-weight:normal"><strong>Este tão aguardado volume, que a Dom Quixote se orgulha de publicar, vem colmatar um hiato de mais de uma dezena de anos sem se editar um livro de poesia de José Carlos de Vasconcelos.</strong></h4>
+								<p style="text-align:left !important"><br><strong>José Carlos de Vasconcelos</strong> escreve poesia desde muito jovem e, aos 19 anos, quando publicou o seu primeiro livro, alcançou os mais rasgados elogios.<br>
+								Nos anos 60 e 70 ainda deu à estampa alguns poemários, mas, embora nunca tenha deixado a escrever, a sua atividade como jornalista acabou por afastá-lo da publicação. <br>
+								Depois de dar visibilidade a tantos escritores ao longo de anos e anos no <em>JL–Jornal de Letras, Artes e Ideias</em>, que dirigiu desde o primeiro número, regressa agora com um livro de poesia que vai ser surpreendente para todos os seus leitores. <br><br>
+								Nele, fala de si, de episódios da infância, do passar do tempo, de política, do encontro com a natureza, da sua perplexidade perante o presente e também, ou sobretudo, da própria escrita.</p>
+								<p style="text-align:center"><br><strong>“A oralidade da poesia de José Carlos de Vasconcelos é sobretudo do domínio do <em>cantabile</em>. A sua aparente espontaneidade oculta, porém, uma grande complexidade formal. Se o verso é livre, o seu abandono é cuidadosamente vigiado”. </strong><br>Manuel António Pina</p>
+								<p style="text-align:center"><strong>“(…) a vida das palavras que ao juntarem-se criam universos próprios, mundos poéticos em que o leitor entra num encantamento que lhe acrescenta sentido à existência. O apego à luz como clarão de vida, o verso irregular a dar o ritmo vário dos sentidos, a consciência do literário que pensa as palavras sem temer convenções”.</strong><br>Maria Alzira Seixo</p>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			<hr width="91%" color="42b649">
+			<br><br>
+<!-- Sobre o autor -->
+<table align="center" width="100%">
+	<tr>
+        <td width="100%" class="stack-column-center">
+            <table align="left" width="250" class="center-on-narrow">
+                <tbody>
+					<tr>
+                    	<td align="left" valign="top">
+							<img alt="José Carlos de Vasconcelos." src="https://1drv.ms/i/c/a5ece9195a592475/IQTZBZbnz3QvRpY1XX1KXYE4AZzxoWKHPvOvNacEtxqFVw0?width=280&height=420" width="250">
+						</td>
+					</tr>
+				</tbody>
+			</table>
+            <table align="right" width="400" class="center-on-narrow">
+                <tbody>
+					<tr>
+                    	<td valign="top" style="padding: 0px 20px 0px 0px">
+                        	<p><strong>José Carlos de Vasconcelos</strong> nasceu em 1940, em Freamunde.<br>
+							Viveu na Póvoa de Varzim, onde começou muito cedo a colaborar em jornais e a ter intensa atividade cultural e associativa. <br>
+							Cursou Direito em Coimbra, sendo destacado dirigente estudantil, nomeadamente presidente da assembleia magna da Associação Académica, fundador e presidente do Círculo de Estudos Literários, ator e membro do conselho artístico do TEUC, dirigente do Cineclube e chefe de redação da revista de cultura <em>Vértice</em>.<br>
+							Já licenciado, foi para a redação do <em>Diário de Lisboa</em>. <br>
+							Como advogado, foi defensor de presos políticos no Tribunal Plenário, e de escritores, artistas e jornalistas acusados sobretudo de «abuso de liberdade de imprensa».<br>
+							Fez inúmeras sessões de leitura de poesia, só ou acompanhado por Carlos Paredes, e participou em sessões de Canto Livre, com José Afonso, Adriano Correia de Oliveira e Francisco Fanhais, entre outros.<br>
+							Após o 25 de Abril esteve na direção do <em>Diário de Notícias</em> e da informação da RTP. Nesta fez, em 1974, com Fernando Assis Pacheco, o primeiro programa literário, Escrever É Lutar, e foi comentador durante muitos anos e membro do seu Conselho de Opinião.<br>
+							Fundou, com outros profissionais de informação, o semanário <em>O Jornal</em>, grupo Projornal, propriedade dos próprios jornalistas, de que foi diretor editorial/líder, criando outros títulos, entre eles, em 1981, o <em>JL – Jornal de Letras, Artes e Ideias</em>, quinzenário único nos países de língua portuguesa, dirigindo-o sempre, desde o início. <br>
+							A chancela <em>O Jornal</em> editou também livros de importantes escritores portugueses e brasileiros; e a Projornal criou, com um grupo de profissionais de rádio, a <em>TSF/Rádio Jornal</em>. <br>
+							Igualmente foi fundador, e diretor editorial, da revista <em>Visão</em>. <br>
+							Presidiu à assembleia e conselho geral do Sindicato dos Jornalistas e à direção e assembleia do Clube de Jornalistas.<br>
+							Além da sua atividade cívica e política, incluindo ter sido deputado, recebeu numerosos prémios e distinções em Portugal e no Brasil. <br>
+							Tem editados dez títulos de poesia (o último em 2013), três infantojuvenis, dois de entrevistas, um sobre Lei de Imprensa/Liberdade de Imprensa e outro de textos sobre a Póvoa de Varzim, tendo vários outros livros em preparação.
+							</p>
+						</td>
+					</tr>
+            	</tbody>
+			</table>
+        </td>
+    </tr>
+</table>
+<br>
+<hr width="91%" color="42b649">
+<br>
+<!-- Capa e especificações -->
+<table align="center" width="100%">
+	<tr>
+        <td width="100%" class="stack-column-center">
+            <table align="left" width="250" class="center-on-narrow">
+                <tbody>
+					<tr>
+                    	<td align="left" valign="top">
+							<img alt="&quot;Os Sete Sentidos e Outros Lugares&quot;, de José Carlos de Vasconcelos." src="https://1drv.ms/i/c/a5ece9195a592475/IQSp4JJdx8S8R7IpjjG3-BGLARHqx2bJxBvGdsV8ixLaGbQ?width=1042&height=1400" width="250">
+						</td>
+					</tr>
+				</tbody>
+			</table>
+            <table align="right" width="400" class="center-on-narrow">
+                <tbody>
+					<tr>
+                    	<td valign="top" style="padding: 0px 20px 0px 0px">
+                        	<p style="line-height: 250%">
+							Poesia<br>
+							152 páginas<br>
+							15,50 Euros<br>
+							ISBN: 978-972-20-8829-9<br>
+							1.ª Edição: Fevereiro 2026<br>
+							Dom Quixote
+							</p>
+						</td>
+					</tr>
+            	</tbody>
+			</table>
+        </td>
+    </tr>
+</table>
+					<table align="center" width="100%">
+	<tbody>
+		<tr>
+			<td valign="top" align="center" style="padding: 10px">
+				<p style="text-align: center; line-height: 150%">Para mais informações:<br>
+				Rui Breda<br>
+				938 527 410<br></p>
+			</td>
+		</tr>
+		<tr>
+				<td style="padding: 0.4em 0em 0em 0em; text-align: center" class="full-width-image"><img src="https://onedrive.live.com/embed?resid=A5ECE9195A592475%21123446&authkey=%21AF8CaGSbZcojQpU&width=700&height=125" alt="Dom Quixote" border="0" align="center" width="700" style="width: 100%; max-width: 700px; height: auto;"></td>
+            </tr>
+	</tbody>
+					</table>
+                  </table></td>
+              </tr>
+          </table>
+            <!-- Email Body : END --> 
+            
+            <!-- Email Footer : BEGIN -->
+            
+            <!-- Email Footer : END -->
+            
+			</td></tr></table>
+</body>
+</html>
